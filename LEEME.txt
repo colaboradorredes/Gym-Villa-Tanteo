@@ -1,0 +1,28 @@
+GYM VILLA TANTEO - como ponerla online gratis y en el iPhone
+=============================================================
+
+Esta carpeta ya es una pagina web completa (index.html + icono + modo sin conexion).
+Solo hay que subirla a un alojamiento gratuito de paginas estaticas y pasar la direccion a los amigos.
+
+OPCION 1 - GitHub Pages (gratis, hace falta una cuenta de GitHub)
+ 1. Crea un repositorio nuevo, publico, en github.com.
+ 2. Sube TODOS los archivos de esta carpeta (index.html, sw.js, manifest.webmanifest y los icon-*.png).
+ 3. Entra en Settings > Pages, elige la rama "main" y la carpeta "/ (root)", y guarda.
+ 4. En uno o dos minutos te dara una direccion tipo https://tuusuario.github.io/nombre-del-repositorio/
+
+OPCION 2 - Netlify o Cloudflare Pages (tienen plan gratuito)
+ - Netlify: arrastra la carpeta a app.netlify.com/drop. Puede pedirte crear una cuenta gratuita para que no caduque.
+ - Cloudflare Pages: crea un proyecto y sube la carpeta como "Direct upload".
+
+INSTALAR EN EL IPHONE (cada amigo, con la direccion que le pases)
+ 1. Abrir la direccion en SAFARI (no en el navegador de WhatsApp ni en Chrome).
+ 2. Pulsar el boton Compartir (cuadrado con flecha hacia arriba).
+ 3. Elegir "Anadir a pantalla de inicio" y pulsar "Anadir".
+ Se abre como una app, con su icono, a pantalla completa y tambien sin conexion despues de la primera vez.
+
+IMPORTANTE
+ - Los datos de cada persona se guardan en su propio movil. La version de la pantalla de inicio guarda aparte de Safari:
+   si ya habias usado la web en Safari, exporta la copia de seguridad (pantalla de elegir perfil) e importala en la app instalada.
+ - El ranking en esta version se actualiza intercambiando perfiles: en la pestana Ranking, "Exportar mi perfil" y
+   "Importar perfil de un amigo". La base de datos compartida en tiempo real solo funciona dentro de Claude.
+ - Si cambias el archivo index.html y lo vuelves a subir, la app se actualiza sola la proxima vez que se abra con conexion.
